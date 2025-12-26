@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita chapters</title>
+    <!-- favicon -->
+    <link rel="icon" href="./Assets/Images/favicon/bhagavad-gita.png">
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./Assets/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./Assets/CSS/bootstrap.min.css.map">
+    <link rel="stylesheet" href="./Assets/CSS/bootstrap-icons.min.css">
+    <!-- allmin -->
+    <link rel="stylesheet" href="./Assets/CSS/all.min.css">
+    <!-- webfonts -->
+    <link rel="stylesheet" href="./Assets/webfonts/">
+    <!-- fonts -->
+    <link rel="stylesheet" href="./Assets/CSS/fonts.css">
+    <!-- custom css -->
+    <link rel="stylesheet" href="./Assets/CSS/style.css">
+</head>
+
+<body>
+    <!-- header -->
+    <header class="header">
+        <div class="container header-container">
+
+            <div class="left">
+                <img src="./Assets/Images/logo/bhagavad-gita.png" alt="Bhagavad Gita Logo">
+                <span class="fw-bold fs-4" style="color: #3D3929;">Bhagavad Gita</span>
+            </div>
+
+            <nav class="nav fw-semibold" style="color: #3D3929;">
+                <a href="#" class="dropdown  " role="button" data-bs-toggle="dropdown">Chapters <i
+                        class="bi bi-chevron-down"></i>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Chapter 1</a></li>
+                        <li><a class="dropdown-item" href="#">Chapter 2</a></li>
+                        <li><a class="dropdown-item" href="#">Chapter 3</a></li>
+                        <li><a class="dropdown-item" href="#">Chapter 4</a></li>
+                        <li><a class="dropdown-item" href="#">Chapter 5</a></li>
+                        <li><a class="dropdown-item" href="#">Chapter 6</a></li>
+                        <li><a class="dropdown-item" href="#">Chapter 7</a></li>
+                        <li><a class="dropdown-item" href="#">Chapter 8</a></li>
+                    </ul>
+                </a>
+                <a href="#">Quotes</a>
+                <a href="#">About Gita</a>
+                <a href="#">Gita AI</a>
+                <a href="#">Donate</a>
+                <a href="./index.html">Home</a>
+            </nav>
+
+            <div class="right">
+                <i class="bi bi-search"></i>
+                <i class="bi bi-moon"></i>
+
+                <div class="lang">
+                    <img src="https://flagcdn.com/w20/gb.png">
+                    <span>EN</span>
+                </div>
+
+                <button class="btn">
+                    <i class="bi bi-person"></i> Sign In
+                </button>
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <!-- hero -->
+        <!-- <section>
+            <div class="container-fluid p-0">
+                <div class="row g-0 shadow-wrap">
+                    <div class="col-12">
+                        <img src="./Assets/Images/hero/bhagavad-gita-21x9-2304x990.webp" class="img-fluid w-100  d-block"
+                            alt="">
+                    </div>
+                </div>
+            </div>
+
+        </section> -->
+
+        <!-- chapter -->
+        <section>
+            <div class="container">
+                <div class="row">
+                    <div class="title">
+                        <div class="chapters">
+                            <h1 class="fw-bold" style="color: #3D3929;">Chapters</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    <!--  -->
+    <div class="container my-5">
+        <div class="row">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-md-8">
+
+                <!-- Chapter Header -->
+                <div id="chapterHeader" class="mb-4"></div>
+
+                <!-- All verses -->
+                <div id="versesContent"></div>
+
+                <!-- Navigation Buttons -->
+                <div class="d-flex justify-content-between my-5">
+                    <button id="prevChapter" class="btn btn-outline-secondary">
+                        ← Previous Chapter
+                    </button>
+
+                    <button id="nextChapter" class="btn btn-warning text-white">
+                        Next Chapter →
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDEBAR -->
+            <div class="col-md-4">
+
+                <img src="./img/1st img.webp" class="img-fluid mb-4" />
+
+                <h6 class="text-muted">VERSES</h6>
+                <div id="verseButtons" class="d-flex flex-wrap gap-2"></div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    </main>
+    <footer></footer>
+
+    <script src="./Assets/JS/script.js"></script>
+    <script src="./Assets/JS/gita.js"></script>
+    <script src="./Assets/JS/bootstrap.bundle.min.js"></script>
+    <script src="./Assets/JS/bootstrap.bundle.min.js.map"></script>
+
+    
+</body>
+
+</html>

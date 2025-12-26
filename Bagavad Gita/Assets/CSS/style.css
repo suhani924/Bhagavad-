@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter';
+}
+
+.header {
+    background: #faf9f5;
+    border-bottom: 1px solid #eee;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+}
+.header-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+
+.nav {
+    display: flex;
+    gap: 28px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #222;
+    font-size: 15px;
+}
+
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.lang {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn {
+    background: #e76f3c;
+    color: #fff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+body {
+    overflow-x: hidden;
+}
+/* hero */
+.shadow-wrap {
+    position: relative;
+    display: block;
+}
+
+.shadow-wrap::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    inset: 0;
+    background: linear-gradient(to top,
+           rgba(255, 255, 255, 1) 0%,
+        rgba(255, 255, 255, 0.85) 20%,
+        rgba(255, 255, 255, 0.5) 45%,
+        rgba(255, 255, 255, 0.2) 65%,
+        rgba(255, 255, 255, 0) 100%);
+    pointer-events: none;
+}
+/* chapters */
+.chapters h1{
+    font-family: 'Crimson Pro';
+}
